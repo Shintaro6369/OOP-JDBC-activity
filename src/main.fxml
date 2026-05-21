@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15.0" alignment="CENTER" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller">
+   <children>
+      <Label text="Student Record Management System" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+      
+      <GridPane hgap="10.0" vgap="10.0">
+         <children>
+            <Label text="Name:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="txtName" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            
+            <Label text="Course:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtCourse" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            
+            <Label text="Year Level:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <ChoiceBox fx:id="cbYear" prefWidth="150.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+         </children>
+      </GridPane>
+      
+      <HBox spacing="10.0" alignment="CENTER">
+         <children>
+            <Button text="Add" onAction="#addStudent" prefWidth="70.0"/>
+            <Button text="Update" onAction="#updateStudent" prefWidth="70.0"/>
+            <Button text="Delete" onAction="#deleteStudent" prefWidth="70.0"/>
+            <Button text="Clear" onAction="#clearFields" prefWidth="70.0"/>
+         </children>
+      </HBox>
+      
+      <TableView fx:id="table" prefHeight="250.0" prefWidth="450.0">
+        <columns>
+          <TableColumn fx:id="colId" text="ID" prefWidth="50.0" />
+          <TableColumn fx:id="colName" text="Name" prefWidth="150.0" />
+          <TableColumn fx:id="colCourse" text="Course" prefWidth="130.0" />
+          <TableColumn fx:id="colYear" text="Year Level" prefWidth="110.0" />
+        </columns>
+      </TableView>
+   </children>
+   <padding>
+      <Insets top="20.0" right="20.0" bottom="20.0" left="20.0"/>
+   </padding>
+</VBox>
